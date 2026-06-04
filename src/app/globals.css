@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-source text-text bg-off-white;
+  }
+}
+
+@layer utilities {
+  .hero-peach {
+    background: linear-gradient(135deg, theme('colors.navy.DEFAULT') 60%, rgba(222, 166, 127, .3));
+  }
+}
