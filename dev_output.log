@@ -1,0 +1,21 @@
+
+> nextjs-app@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s (561 modules)
+ GET / 200 in 4867ms
+ ✓ Compiled in 488ms (265 modules)
+ ○ Compiling /pole ...
+ ✓ Compiled /pole in 4.1s (534 modules)
+ GET /pole 200 in 4223ms
+ ✓ Compiled /missions in 195ms (536 modules)
+ GET /missions 200 in 266ms
+ ✓ Compiled /outils in 206ms (538 modules)
+ GET /outils 200 in 269ms
+[?25h
